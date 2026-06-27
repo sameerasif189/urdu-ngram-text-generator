@@ -1,0 +1,13 @@
+# Trained models / large corpora / artifacts
+*.pkl
+*.json
+*.txt
+*.png
+!requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
